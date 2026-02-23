@@ -1,0 +1,12 @@
+# Colcon build artifacts
+build/
+install/
+log/
+
+# Piper TTS binaries and models (too large for git)
+piper/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
